@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Bloom & Co — Product</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet"/>
+<style>
+:root{--rose:#f9c6ce;--lavender:#d8c9f0;--mint:#b8e8da;--peach:#fcdab0;--cream:#fdf6ee;--text:#4a3f5c;--accent:#b07cc6;--accent2:#9b63b3}
+body{font-family:'Nunito',sans-serif;background:var(--cream);color:var(--text)}
+.navbar{background:rgba(253,246,238,.97);backdrop-filter:blur(10px);border-bottom:1px solid #f0e4d8}
+.navbar-brand{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--accent)!important}
+.nav-link{color:var(--text)!important;font-weight:600;padding:8px 14px!important;border-radius:8px;transition:.2s}
+.nav-link:hover{color:var(--accent)!important;background:rgba(176,124,198,.1)}
+.btn-nav{background:var(--accent);color:#fff!important;border-radius:50px;padding:7px 22px!important}
+.btn-nav:hover{background:var(--accent2);color:#fff!important}
+.main-img{border-radius:24px;object-fit:cover;width:100%;max-height:480px;box-shadow:0 16px 50px rgba(120,80,160,.18)}
+.thumb{width:80px;height:80px;object-fit:cover;border-radius:12px;cursor:pointer;border:2px solid transparent;transition:.2s}
+.thumb:hover,.thumb.active{border-color:var(--accent)}
+.section-title{font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--text)}
+.stars{color:#f5a623}
+.qty-btn{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--accent);background:transparent;color:var(--accent);font-size:1.1rem;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;justify-content:center}
+.qty-btn:hover{background:var(--accent);color:#fff}
+.qty-val{font-size:1.1rem;font-weight:700;min-width:30px;text-align:center}
+.btn-bloom{background:var(--accent);color:#fff;border:none;border-radius:50px;padding:14px 36px;font-weight:700;font-size:1rem;transition:.3s;box-shadow:0 6px 22px rgba(176,124,198,.35)}
+.btn-bloom:hover{background:var(--accent2);transform:translateY(-2px);color:#fff}
+.btn-bloom-out{background:transparent;color:var(--accent);border:2px solid var(--accent);border-radius:50px;padding:12px 28px;font-weight:700;font-size:1rem;transition:.3s}
+.btn-bloom-out:hover{background:var(--accent);color:#fff}
+.badge-tag{font-size:.8rem;border-radius:50px;padding:4px 14px;font-weight:700;background:#fde8ec;color:#a83050}
+.info-tab{background:#fff;border-radius:20px;padding:28px;border:1px solid #f0e4f8}
+.tab-btn{background:transparent;border:none;font-family:'Nunito',sans-serif;font-weight:600;font-size:1rem;color:#9085a0;padding:10px 20px;border-radius:50px;cursor:pointer;transition:.2s}
+.tab-btn.active,.tab-btn:hover{background:var(--lavender);color:var(--text)}
+.review-card{background:#fff;border-radius:16px;padding:20px;border-left:4px solid var(--lavender)}
+/* RELATED */
+.prod-card{background:#fff;border-radius:22px;overflow:hidden;border:1px solid #f0e4f8;transition:.3s;text-decoration:none;color:inherit;display:block}
+.prod-card:hover{transform:translateY(-6px);box-shadow:0 14px 44px rgba(176,124,198,.2)}
+.prod-card img{width:100%;height:200px;object-fit:cover}
+.prod-card .info{padding:16px}
+.prod-price{color:var(--accent);font-weight:700;font-size:1.05rem}
+footer{background:#3d3050;color:#b0a0c8}
+footer a{color:#c9b8e8;text-decoration:none}
+footer a:hover{color:#fff}
+.footer-brand{font-family:'Playfair Display',serif;font-size:1.9rem;color:#fff}
+.social-btn{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.1);display:inline-flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;transition:.2s}
+.social-btn:hover{background:var(--accent)}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">🌸 Bloom & Co</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-center gap-1">
+        <li><a class="nav-link "    href="index.html">Home</a></li>
+        <li><a class="nav-link active"    href="shop.html">Shop</a></li>
+        <li><a class="nav-link "   href="about.html">About</a></li>
+        <li><a class="nav-link "    href="blog.html">Blog</a></li>
+        <li><a class="nav-link " href="contact.html">Contact</a></li>
+        <li class="ms-2"><a class="nav-link btn-nav" href="shop.html"><i class="bi bi-bag-heart"></i> Shop Now</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="py-5">
+  <div class="container">
+    <nav aria-label="breadcrumb" class="mb-4">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html" style="color:var(--accent)">Home</a></li>
+        <li class="breadcrumb-item"><a href="shop.html" style="color:var(--accent)">Shop</a></li>
+        <li class="breadcrumb-item active">Rose Glow Serum</li>
+      </ol>
+    </nav>
+
+    <div class="row g-5">
+      <!-- IMAGES -->
+      <div class="col-lg-6">
+        <img id="mainImg" src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=80" alt="Rose Glow Serum" class="main-img mb-3"/>
+        <div class="d-flex gap-2 flex-wrap">
+          <img class="thumb active" src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=200&q=80" onclick="changeImg(this,'https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=80')" alt=""/>
+          <img class="thumb" src="https://images.unsplash.com/photo-1570194065650-d99fb4b38e74?w=200&q=80" onclick="changeImg(this,'https://images.unsplash.com/photo-1570194065650-d99fb4b38e74?w=700&q=80')" alt=""/>
+          <img class="thumb" src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=200&q=80" onclick="changeImg(this,'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=700&q=80')" alt=""/>
+          <img class="thumb" src="https://images.unsplash.com/photo-1599305090598-fe179d501227?w=200&q=80" onclick="changeImg(this,'https://images.unsplash.com/photo-1599305090598-fe179d501227?w=700&q=80')" alt=""/>
+        </div>
+      </div>
+
+      <!-- DETAILS -->
+      <div class="col-lg-6">
+        <span class="badge-tag mb-3 d-inline-block">✨ Bestseller</span>
+        <h1 class="section-title mb-2">Rose Glow Serum</h1>
+        <div class="d-flex align-items-center gap-2 mb-3">
+          <span class="stars fs-5">★★★★★</span>
+          <span class="text-muted small">(127 reviews)</span>
+        </div>
+        <div class="d-flex align-items-center gap-3 mb-4">
+          <span style="font-size:2rem;font-weight:700;color:var(--accent)">$34.99</span>
+          <span class="text-muted text-decoration-line-through">$44.99</span>
+          <span class="badge" style="background:var(--mint);color:#1a5040">Save 22%</span>
+        </div>
+        <p class="mb-4" style="color:#7a6d8a;line-height:1.8">A lightweight, fast-absorbing serum infused with Bulgarian Rose extract and Hyaluronic Acid. Visibly plumps, hydrates, and adds a dewy glass-skin glow. Perfect for all skin types — even sensitive.</p>
+
+        <div class="mb-4">
+          <h6 class="fw-bold mb-2">Choose Shade</h6>
+          <div class="d-flex gap-2">
+            <button class="btn btn-sm rounded-pill" style="background:var(--rose);border:2px solid #c04060;padding:6px 18px">Petal Pink</button>
+            <button class="btn btn-sm rounded-pill" style="background:var(--peach);border:1.5px solid #ddd;padding:6px 18px">Peachy Glow</button>
+            <button class="btn btn-sm rounded-pill" style="background:var(--lavender);border:1.5px solid #ddd;padding:6px 18px">Lilac Haze</button>
+          </div>
+        </div>
+
+        <div class="mb-4 d-flex align-items-center gap-3">
+          <h6 class="fw-bold mb-0">Qty:</h6>
+          <button class="qty-btn" onclick="changeQty(-1)">−</button>
+          <span class="qty-val" id="qtyVal">1</span>
+          <button class="qty-btn" onclick="changeQty(1)">+</button>
+        </div>
+
+        <div class="d-flex gap-3 flex-wrap mb-4">
+          <button class="btn btn-bloom"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+          <button class="btn btn-bloom-out"><i class="bi bi-heart"></i> Wishlist</button>
+        </div>
+
+        <div class="d-flex gap-4 flex-wrap small text-muted mt-2">
+          <span><i class="bi bi-truck text-success"></i> Free shipping over $45</span>
+          <span><i class="bi bi-arrow-repeat text-success"></i> 30-day returns</span>
+          <span><i class="bi bi-shield-check text-success"></i> Cruelty-free</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- TABS -->
+    <div class="mt-5">
+      <div class="d-flex gap-2 mb-4 flex-wrap">
+        <button class="tab-btn active" onclick="showTab(this,'desc')">Description</button>
+        <button class="tab-btn" onclick="showTab(this,'ingr')">Ingredients</button>
+        <button class="tab-btn" onclick="showTab(this,'reviews')">Reviews (127)</button>
+      </div>
+      <div class="info-tab" id="tab-desc">
+        <p style="line-height:1.9;color:#6a5f7a">The Rose Glow Serum is your daily dose of petal-soft luxury. Formulated with 10% Bulgarian Rose Hydrosol, Sodium Hyaluronate (three molecular weights), and Niacinamide, it delivers intense hydration while gently brightening uneven skin tone. A light rose scent makes your morning routine feel like a spa ritual. Suitable for morning and evening use — just 2–3 drops is all you need.</p>
+        <ul class="mt-3" style="color:#6a5f7a">
+          <li>Visibly plumps & hydrates within 2 weeks</li>
+          <li>Reduces redness and soothes irritation</li>
+          <li>Non-comedogenic and dermatologist tested</li>
+          <li>Vegan, cruelty-free, and fragrance-free option available</li>
+        </ul>
+      </div>
+      <div class="info-tab d-none" id="tab-ingr">
+        <p class="small" style="color:#6a5f7a;line-height:1.9">Aqua, Rosa Damascena Flower Water, Sodium Hyaluronate, Niacinamide, Glycerin, Panthenol, Allantoin, Rosa Canina Fruit Oil, Centella Asiatica Extract, Phenoxyethanol, Ethylhexylglycerin. Free from parabens, sulphates, mineral oil, and artificial dyes.</p>
+      </div>
+      <div class="d-none" id="tab-reviews">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div class="review-card">
+              <div class="stars mb-2">★★★★★</div>
+              <p class="small mb-3">"Absolutely love this serum. My skin is so dewy and glowy now. Will repurchase forever!"</p>
+              <div class="d-flex gap-2 align-items-center">
+                <img src="https://i.pravatar.cc/36?img=5" class="rounded-circle" width="34" height="34" alt=""/>
+                <small class="fw-bold">Sofia M.</small><small class="text-muted ms-auto">Jan 2025</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="review-card">
+              <div class="stars mb-2">★★★★★</div>
+              <p class="small mb-3">"Lightweight and absorbs so fast. Layered perfectly under my SPF. Smells like heaven!"</p>
+              <div class="d-flex gap-2 align-items-center">
+                <img src="https://i.pravatar.cc/36?img=9" class="rounded-circle" width="34" height="34" alt=""/>
+                <small class="fw-bold">Lily K.</small><small class="text-muted ms-auto">Feb 2025</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RELATED -->
+    <div class="mt-5">
+      <h2 class="section-title mb-4">You Might Also Love</h2>
+      <div class="row g-4">
+        <div class="col-md-3 col-sm-6"><a href="product.html?id=2" class="prod-card"><img src="https://images.unsplash.com/photo-1602928321679-560bb453f190?w=400&q=80" alt="Candle"/><div class="info"><h6 class="fw-bold mb-1">Lavender Dream Candle</h6><span class="prod-price">$24.99</span></div></a></div>
+        <div class="col-md-3 col-sm-6"><a href="product.html?id=5" class="prod-card"><img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&q=80" alt="Moisturiser"/><div class="info"><h6 class="fw-bold mb-1">Cloud Whip Moisturiser</h6><span class="prod-price">$28.00</span></div></a></div>
+        <div class="col-md-3 col-sm-6"><a href="product.html?id=9" class="prod-card"><img src="https://images.unsplash.com/photo-1599305090598-fe179d501227?w=400&q=80" alt="Face Mist"/><div class="info"><h6 class="fw-bold mb-1">Rosewater Face Mist</h6><span class="prod-price">$19.99</span></div></a></div>
+        <div class="col-md-3 col-sm-6"><a href="product.html?id=3" class="prod-card"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80" alt="Gift Box"/><div class="info"><h6 class="fw-bold mb-1">Pastel Gift Box</h6><span class="prod-price">$49.99</span></div></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="pt-5 pb-3">
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-lg-4">
+        <a class="footer-brand d-block mb-3 text-decoration-none" href="index.html">🌸 Bloom &amp; Co</a>
+        <p class="small">Pastel lifestyle products curated with love.<br/>Find beauty in every soft corner of your world.</p>
+        <div class="d-flex gap-2 mt-3">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn"><i class="bi bi-instagram"></i></a>
+          <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="social-btn"><i class="bi bi-pinterest"></i></a>
+          <a href="https://tiktok.com"    target="_blank" rel="noopener noreferrer" class="social-btn"><i class="bi bi-tiktok"></i></a>
+          <a href="https://facebook.com"  target="_blank" rel="noopener noreferrer" class="social-btn"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6 class="text-white mb-3">Shop</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-1"><a href="shop.html">All Products</a></li>
+          <li class="mb-1"><a href="shop.html#skincare">Skincare</a></li>
+          <li class="mb-1"><a href="shop.html#decor">Home Décor</a></li>
+          <li class="mb-1"><a href="shop.html#gifts">Gifts</a></li>
+          <li class="mb-1"><a href="shop.html#accessories">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6 class="text-white mb-3">Company</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-1"><a href="about.html">About Us</a></li>
+          <li class="mb-1"><a href="blog.html">Blog</a></li>
+          <li class="mb-1"><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6 class="text-white mb-3">Get in Touch</h6>
+        <p class="small"><a href="mailto:hello@bloomandco.com" style="color:#c9b8e8">hello@bloomandco.com</a></p>
+        <p class="small"><a href="tel:+12125550184" style="color:#c9b8e8">+1 (212) 555-0184</a></p>
+        <p class="small">Mon–Fri, 9am–6pm EST</p>
+        <p class="small"><i class="bi bi-geo-alt"></i> 42 Petal Lane, New York, NY</p>
+      </div>
+    </div>
+    <hr style="border-color:#5a4d70"/>
+    <p class="text-center small mb-0">© 2025 Bloom &amp; Co. Made with 🌸 All rights reserved.</p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+<!-- DELETE the old <nav>...</nav> block -->
+<!-- PASTE this in its place -->
+
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">🌸 Bloom & Co</a>
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-center gap-1">
+        <li><a class="nav-link active" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="shop.html">Shop</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="blog.html">Blog</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="ms-2">
+          <a class="nav-link btn-nav" href="shop.html">
+            <i class="bi bi-bag-heart"></i> Shop Now
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<footer class="pt-5 pb-3">
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-lg-4">
+        <a class="footer-brand" href="index.html">🌸 Bloom & Co</a>
+        <div class="d-flex gap-2 mt-3">
+          <a href="https://instagram.com" target="_blank" class="social-btn">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a href="https://pinterest.com" target="_blank" class="social-btn">
+            <i class="bi bi-pinterest"></i>
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6>Shop</h6>
+        <ul class="list-unstyled">
+          <li><a href="shop.html">All Products</a></li>
+          <li><a href="shop.html#skincare">Skincare</a></li>
+          <li><a href="shop.html#decor">Home Décor</a></li>
+          <li><a href="shop.html#gifts">Gifts</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6>Company</h6>
+        <ul class="list-unstyled">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6>Get in Touch</h6>
+        <a href="mailto:hello@bloomandco.com">hello@bloomandco.com</a>
+      </div>
+    </div>
+    <hr/>
+    <p class="text-center">© 2025 Bloom & Co. Made with 🌸</p>
+  </div>
+</footer>

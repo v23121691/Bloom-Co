@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Bloom & Co — Contact</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet"/>
+<style>
+:root{--rose:#f9c6ce;--lavender:#d8c9f0;--mint:#b8e8da;--peach:#fcdab0;--cream:#fdf6ee;--text:#4a3f5c;--accent:#b07cc6;--accent2:#9b63b3}
+body{font-family:'Nunito',sans-serif;background:var(--cream);color:var(--text)}
+.navbar{background:rgba(253,246,238,.97);backdrop-filter:blur(10px);border-bottom:1px solid #f0e4d8}
+.navbar-brand{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--accent)!important}
+.nav-link{color:var(--text)!important;font-weight:600;padding:8px 14px!important;border-radius:8px;transition:.2s}
+.nav-link:hover,.nav-link.active{color:var(--accent)!important;background:rgba(176,124,198,.1)}
+.btn-nav{background:var(--accent);color:#fff!important;border-radius:50px;padding:7px 22px!important}
+.btn-nav:hover{background:var(--accent2);color:#fff!important}
+.page-hero{background:linear-gradient(135deg,#fde8ec,#ede0f8,#d4f4f0);padding:70px 0 40px}
+.page-hero h1{font-family:'Playfair Display',serif;font-size:2.8rem}
+.section-title{font-family:'Playfair Display',serif;font-size:2rem}
+/* FORM */
+.contact-form{background:#fff;border-radius:24px;padding:40px;border:1px solid #f0e4f8;box-shadow:0 8px 32px rgba(176,124,198,.1)}
+.form-control,.form-select{border-radius:12px;border:1.5px solid #e0d0f0;padding:12px 16px;font-family:'Nunito',sans-serif;transition:.2s}
+.form-control:focus,.form-select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(176,124,198,.15)}
+label{font-weight:600;margin-bottom:6px;font-size:.9rem}
+.btn-bloom{background:var(--accent);color:#fff;border:none;border-radius:50px;padding:14px 40px;font-weight:700;font-size:1rem;transition:.3s;width:100%}
+.btn-bloom:hover{background:var(--accent2);color:#fff;transform:translateY(-2px)}
+/* INFO CARDS */
+.info-card{background:#fff;border-radius:20px;padding:28px;border:1px solid #f0e4f8;text-align:center;transition:.3s}
+.info-card:hover{transform:translateY(-5px);box-shadow:0 12px 36px rgba(176,124,198,.15)}
+.info-icon{width:60px;height:60px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin:0 auto 16px}
+/* FAQ */
+.faq-item{background:#fff;border-radius:16px;margin-bottom:12px;border:1px solid #f0e4f8;overflow:hidden}
+.faq-q{padding:18px 20px;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;align-items:center;color:var(--text)}
+.faq-q:hover{color:var(--accent)}
+.faq-a{padding:0 20px 18px;color:#7a6d8a;line-height:1.8;display:none}
+.faq-a.open{display:block}
+footer{background:#3d3050;color:#b0a0c8}
+footer a{color:#c9b8e8;text-decoration:none}
+footer a:hover{color:#fff}
+.footer-brand{font-family:'Playfair Display',serif;font-size:1.9rem;color:#fff}
+.social-btn{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.1);display:inline-flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;transition:.2s}
+.social-btn:hover{background:var(--accent)}
+.success-msg{display:none;background:var(--mint);color:#1a5040;border-radius:14px;padding:16px 20px;font-weight:600;margin-bottom:20px}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">🌸 Bloom & Co</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-center gap-1">
+        <li><a class="nav-link "    href="index.html">Home</a></li>
+        <li><a class="nav-link "    href="shop.html">Shop</a></li>
+        <li><a class="nav-link "   href="about.html">About</a></li>
+        <li><a class="nav-link "    href="blog.html">Blog</a></li>
+        <li><a class="nav-link active" href="contact.html">Contact</a></li>
+        <li class="ms-2"><a class="nav-link btn-nav" href="shop.html"><i class="bi bi-bag-heart"></i> Shop Now</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="page-hero text-center">
+  <div class="container">
+    <h1>Say Hello 💌</h1>
+    <p class="mt-2" style="color:#7a6d8a;font-size:1.05rem">We'd love to hear from you — questions, feedback, or just a good vibe</p>
+    <nav aria-label="breadcrumb" class="mt-3"><ol class="breadcrumb justify-content-center"><li class="breadcrumb-item"><a href="index.html" style="color:var(--accent)">Home</a></li><li class="breadcrumb-item active">Contact</li></ol></nav>
+  </div>
+</section>
+
+<!-- INFO CARDS -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4 mb-5">
+      <div class="col-md-4">
+        <div class="info-card">
+          <div class="info-icon" style="background:#fde8ec"><i class="bi bi-envelope-heart" style="color:#c04060"></i></div>
+          <h6 class="fw-bold mb-1">Email Us</h6>
+          <p class="text-muted small mb-1"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="6c04090000032c0e000303010d02080f03420f0301">[email&#160;protected]</a></p>
+          <p class="text-muted small">We reply within 24 hours</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="info-card">
+          <div class="info-icon" style="background:#ede0f8"><i class="bi bi-telephone" style="color:#9b63b3"></i></div>
+          <h6 class="fw-bold mb-1">Call Us</h6>
+          <p class="text-muted small mb-1">+1 (212) 555-0184</p>
+          <p class="text-muted small">Mon–Fri, 9am–6pm EST</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="info-card">
+          <div class="info-icon" style="background:#d4f4ec"><i class="bi bi-geo-alt" style="color:#2e7060"></i></div>
+          <h6 class="fw-bold mb-1">Visit Us</h6>
+          <p class="text-muted small mb-1">42 Petal Lane, New York</p>
+          <p class="text-muted small">NY 10001, USA</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-5">
+      <!-- FORM -->
+      <div class="col-lg-7">
+        <div class="contact-form">
+          <h2 class="section-title mb-2">Send a Message</h2>
+          <p class="text-muted mb-4">Fill in the form and we'll get back to you as soon as possible 🌸</p>
+          <div id="successMsg" class="success-msg"><i class="bi bi-check-circle me-2"></i>Message sent! We'll be in touch soon. 🌸</div>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label>First Name</label>
+              <input type="text" class="form-control" placeholder="Clara"/>
+            </div>
+            <div class="col-md-6">
+              <label>Last Name</label>
+              <input type="text" class="form-control" placeholder="Chen"/>
+            </div>
+            <div class="col-12">
+              <label>Email Address</label>
+              <input type="email" class="form-control" placeholder="hello@example.com"/>
+            </div>
+            <div class="col-12">
+              <label>Subject</label>
+              <select class="form-select">
+                <option value="">Select a topic...</option>
+                <option>Order Enquiry</option>
+                <option>Product Question</option>
+                <option>Returns & Refunds</option>
+                <option>Wholesale</option>
+                <option>General</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label>Message</label>
+              <textarea class="form-control" rows="5" placeholder="Tell us how we can help..."></textarea>
+            </div>
+            <div class="col-12">
+              <button class="btn btn-bloom" onclick="submitForm()">Send Message 💌</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ + MAP -->
+      <div class="col-lg-5">
+        <h2 class="section-title mb-4">FAQs</h2>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">When will my order arrive? <i class="bi bi-chevron-down"></i></div>
+          <div class="faq-a">Orders ship within 1–2 business days. Standard shipping takes 3–5 business days within the US.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">How do I return a product? <i class="bi bi-chevron-down"></i></div>
+          <div class="faq-a">We offer 30-day hassle-free returns. Simply email us your order number and we'll arrange a return label.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">Are all products cruelty-free? <i class="bi bi-chevron-down"></i></div>
+          <div class="faq-a">Yes! Every single product in our range is 100% cruelty-free and vegan. We never compromise on this.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">Do you ship internationally? <i class="bi bi-chevron-down"></i></div>
+          <div class="faq-a">We currently ship to 38 countries. International orders typically arrive within 7–14 business days.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">Can I track my order? <i class="bi bi-chevron-down"></i></div>
+          <div class="faq-a">Yes — you'll receive a tracking email as soon as your order ships. You can also check your order status on our website.</div>
+        </div>
+
+        <!-- SOCIAL -->
+        <div class="mt-4 p-4" style="background:#fff;border-radius:20px;border:1px solid #f0e4f8">
+          <h6 class="fw-bold mb-3">Follow Us on Social</h6>
+          <div class="d-flex gap-3">
+            <a href="https://instagram.com" target="_blank" style="text-decoration:none;color:var(--text)"><i class="bi bi-instagram fs-4" style="color:#c04060"></i></a>
+            <a href="https://pinterest.com" target="_blank" style="text-decoration:none;color:var(--text)"><i class="bi bi-pinterest fs-4" style="color:#9b0020"></i></a>
+            <a href="https://tiktok.com" target="_blank" style="text-decoration:none;color:var(--text)"><i class="bi bi-tiktok fs-4" style="color:#1a1a2e"></i></a>
+            <a href="https://facebook.com" target="_blank" style="text-decoration:none;color:var(--text)"><i class="bi bi-facebook fs-4" style="color:#1877f2"></i></a>
+          </div>
+          <p class="text-muted small mt-3 mb-0">Tag us with <strong style="color:var(--accent)">#BloomAndCo</strong> to be featured on our page 🌸</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="pt-5 pb-3">
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-lg-4">
+        <a class="footer-brand d-block mb-3 text-decoration-none" href="index.html">🌸 Bloom &amp; Co</a>
+        <p class="small">Pastel lifestyle products curated with love.<br/>Find beauty in every soft corner of your world.</p>
+        <div class="d-flex gap-2 mt-3">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn"><i class="bi bi-instagram"></i></a>
+          <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="social-btn"><i class="bi bi-pinterest"></i></a>
+          <a href="https://tiktok.com"    target="_blank" rel="noopener noreferrer" class="social-btn"><i class="bi bi-tiktok"></i></a>
+          <a href="https://facebook.com"  target="_blank" rel="noopener noreferrer" class="social-btn"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6 class="text-white mb-3">Shop</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-1"><a href="shop.html">All Products</a></li>
+          <li class="mb-1"><a href="shop.html#skincare">Skincare</a></li>
+          <li class="mb-1"><a href="shop.html#decor">Home Décor</a></li>
+          <li class="mb-1"><a href="shop.html#gifts">Gifts</a></li>
+          <li class="mb-1"><a href="shop.html#accessories">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6 class="text-white mb-3">Company</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-1"><a href="about.html">About Us</a></li>
+          <li class="mb-1"><a href="blog.html">Blog</a></li>
+          <li class="mb-1"><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6 class="text-white mb-3">Get in Touch</h6>
+        <p class="small"><a href="mailto:hello@bloomandco.com" style="color:#c9b8e8">hello@bloomandco.com</a></p>
+        <p class="small"><a href="tel:+12125550184" style="color:#c9b8e8">+1 (212) 555-0184</a></p>
+        <p class="small">Mon–Fri, 9am–6pm EST</p>
+        <p class="small"><i class="bi bi-geo-alt"></i> 42 Petal Lane, New York, NY</p>
+      </div>
+    </div>
+    <hr style="border-color:#5a4d70"/>
+    <p class="text-center small mb-0">© 2025 Bloom &amp; Co. Made with 🌸 All rights reserved.</p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+<!-- DELETE the old <nav>...</nav> block -->
+<!-- PASTE this in its place -->
+
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">🌸 Bloom & Co</a>
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-center gap-1">
+        <li><a class="nav-link active" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="shop.html">Shop</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="blog.html">Blog</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="ms-2">
+          <a class="nav-link btn-nav" href="shop.html">
+            <i class="bi bi-bag-heart"></i> Shop Now
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<footer class="pt-5 pb-3">
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-lg-4">
+        <a class="footer-brand" href="index.html">🌸 Bloom & Co</a>
+        <div class="d-flex gap-2 mt-3">
+          <a href="https://instagram.com" target="_blank" class="social-btn">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a href="https://pinterest.com" target="_blank" class="social-btn">
+            <i class="bi bi-pinterest"></i>
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6>Shop</h6>
+        <ul class="list-unstyled">
+          <li><a href="shop.html">All Products</a></li>
+          <li><a href="shop.html#skincare">Skincare</a></li>
+          <li><a href="shop.html#decor">Home Décor</a></li>
+          <li><a href="shop.html#gifts">Gifts</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6>Company</h6>
+        <ul class="list-unstyled">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6>Get in Touch</h6>
+        <a href="mailto:hello@bloomandco.com">hello@bloomandco.com</a>
+      </div>
+    </div>
+    <hr/>
+    <p class="text-center">© 2025 Bloom & Co. Made with 🌸</p>
+  </div>
+</footer>
